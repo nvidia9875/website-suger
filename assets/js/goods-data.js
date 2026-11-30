@@ -62,7 +62,7 @@ const GOODS = {
       variants: [{ key: "default", sid: 47721611198700, label: "全35種ランダム", price: 1000, img: "seifuku-main.webp" }],
       desc: "SugarNote制服衣装ランダムブロマイドが登場しました。\nメンバーそれぞれの魅力が詰まったソロショットから、ここでしか見られない全員集合ショットまで収録しています。\n制服衣装ならではの、爽やかで特別な雰囲気をお楽しみいただけます。\nどの絵柄が届くかは、開けてからのお楽しみです。\nぜひコレクションしてください。",
       contents: ["ランダムブロマイド 3枚入り", "各個人ブロマイド 6種 / ALLメンバーブロマイド 5種＝全35種"],
-      notes: ["月城蘭花のブロマイドは含まれておりません", "ランダム封入のため絵柄はお選びいただけません"],
+      notes: ["ランダム封入のため絵柄はお選びいただけません"],
       random: { label: "全35種" },
     },
     {
@@ -101,7 +101,7 @@ const GOODS = {
       variants: [{ key: "default", sid: 47721618112748, label: "全35種ランダム", price: 1000, img: "danpra-main.webp" }],
       desc: "SugarNoteダンプラ衣装ランダムブロマイドが登場しました。\nダンスプラクティス動画で着用した衣装姿を、ブロマイドにしました。\nパフォーマンス中とはまた違った表情や、メンバーそれぞれの魅力が詰まった特別な一枚です。\nソロショットから全員集合ショットまで、どの絵柄が届くかは、開けてからのお楽しみです。\nぜひコレクションしてください。",
       contents: ["ランダムブロマイド 3枚入り", "各個人ブロマイド 6種 / ALLメンバーブロマイド 5種＝全35種"],
-      notes: ["月城蘭花のブロマイドは含まれておりません", "ランダム封入のため絵柄はお選びいただけません", "数量限定"],
+      notes: ["ランダム封入のため絵柄はお選びいただけません", "数量限定"],
     },
     {
       id: "debut-bromide",
@@ -154,7 +154,7 @@ const GOODS = {
       category: "ポスター", series: "mv",
       img: "poster-main.webp", price: 3000,
       variantType: "member",
-      /* MV衣装の6名＋ALL の7種。通常衣装の個別5種は掲載しない（2026-09-09 先方指定）。
+      /* MV衣装の5名＋ALL の6種（月城蘭花は 2026-11-30 脱退のため 12/1 に外した）。通常衣装の個別5種は掲載しない（2026-09-09 先方指定）。
          Shopify 側には通常衣装のバリアントも残っているが、サイトからは出さない */
       variants: [
         { key: "ririho", sid: 47724643156204, label: "白咲 里莉穂", price: 3000, img: "poster-mv-ririho.webp" },
@@ -162,11 +162,10 @@ const GOODS = {
         { key: "fuka",   sid: 47724643025132, label: "坂東 楓夏",   price: 3000, img: "poster-mv-fuka.webp" },
         { key: "hinata", sid: 47724643123436, label: "坂東 日奈多", price: 3000, img: "poster-mv-hinata.webp" },
         { key: "airi",   sid: 47724643057900, label: "西条 藍里",   price: 3000, img: "poster-mv-airi.webp" },
-        { key: "rana",   sid: 47724643188972, label: "月城 蘭花",   price: 3000, img: "poster-mv-rana.webp" },
         { key: "all",    sid: 47724643221740, label: "All Member",  price: 3000, img: "poster-mv-all.webp" },
       ],
       desc: "SugarNote衣装のビジュアルポスターです。\n「Pure. Bright. Unstoppable. ― ピュアが、世界を動かす。」\nSugarNoteが描くのは、誰かの理想に合わせた完璧な姿ではなく、自分自身の感情や衝動を信じる「純粋な強さ」。\n純粋で、まっすぐで、どこか危うくも輝くSugarNoteの魅力を、一枚のビジュアルに込めました。\nお部屋やコレクションスペースに飾り、SugarNoteの特別な瞬間をお楽しみください。",
-      contents: ["ビジュアルポスター 1枚", "A4サイズ", "全7種（メンバー6名＋ALLメンバー）"],
+      contents: ["ビジュアルポスター 1枚", "A4サイズ", "全6種（メンバー5名＋ALLメンバー）"],
       notes: ["数量限定商品のため、なくなり次第、販売終了となります。"],
     },
     {
@@ -182,7 +181,6 @@ const GOODS = {
         { key: "nanako", sid: 47393203224812, label: "櫻井 那奈子", price: 1500, img: "stand-nanako.webp" },
         { key: "hinata", sid: 47393203257580, label: "坂東 日奈多", price: 1500, img: "stand-hinata.webp" },
         { key: "ririho", sid: 47393203290348, label: "白咲 里莉穂", price: 1500, img: "stand-ririho.webp" },
-        { key: "rana",   sid: 47721429729516, label: "月城 蘭花",   price: 1500, img: "stand-rana.webp" },
       ],
       desc: "SugarNoteメンバーの実写ビジュアルを使用した、メンバー別アクリルスタンドです。\n土台には星形を採用し、各メンバーのメンバーカラーをイメージしたデザインに仕上げました。\nデスクや棚などに飾り、SugarNoteの世界観を身近にお楽しみいただけます。\nお気に入りのメンバーを選んで飾るほか、全メンバーを揃えてコレクションするのもおすすめです。",
       contents: ["アクリルスタンド 1点", "サイズ 約70mm・星形メンバーカラー台座"],
@@ -214,7 +212,6 @@ const GOODS = {
         { key: "nanako", sid: 47393174814956, label: "櫻井 那奈子", price: 1000, img: "charm-nanako.webp" },
         { key: "hinata", sid: 47393174847724, label: "坂東 日奈多", price: 1000, img: "charm-hinata.webp" },
         { key: "ririho", sid: 47393174880492, label: "白咲 里莉穂", price: 1000, img: "charm-ririho.webp" },
-        { key: "rana",   sid: 47721424781548, label: "月城 蘭花",   price: 1000, img: "charm-rana.webp" },
         { key: "all",    sid: 47393174913260, label: "All Member",  price: 1000, img: "charm-all.webp" },
       ],
       desc: "SugarNoteメンバーをイメージしたオリジナルキャラクターのアクリルキーホルダーです。\nそれぞれのメンバーの個性を生かした、ここでしか手に入らないオリジナルデザインに仕上げました。\nシルバーの星型チャームが付いており、バッグやポーチ、鍵などに取り付けて、いつでもSugarNoteを身近に感じていただけます。\nお気に入りのメンバーを選んで持ち歩くほか、全種類を揃えてコレクションするのもおすすめです。",
@@ -290,7 +287,6 @@ const GOODS = {
         { key: "fuka",   sid: 0, label: "坂東 楓夏",   price: 2000, img: "gothic-cheki-fuka.webp" },
         { key: "hinata", sid: 0, label: "坂東 日奈多", price: 2000, img: "gothic-cheki-hinata.webp" },
         { key: "airi",   sid: 0, label: "西条 藍里",   price: 2000, img: "gothic-cheki-airi.webp" },
-        { key: "rana",   sid: 0, label: "月城 蘭花",   price: 2000, img: "gothic-cheki-rana.webp" },
       ],
       desc: "ここでしか手に入らない「黒ゴシック衣装チェキ」です。\n黒を基調としたゴシック衣装で、可愛く、ちょっぴりミステリアスに。\nいつもとはひと味違うSugarNoteの姿を、一枚のチェキに残してお届けします。",
       contents: ["チェキ 1枚"],
@@ -309,7 +305,6 @@ const GOODS = {
         { key: "fuka",   sid: 0, label: "坂東 楓夏",   sub: "全6種", price: 1500, img: "gothic-brm-fuka.webp" },
         { key: "hinata", sid: 0, label: "坂東 日奈多", sub: "全6種", price: 1500, img: "gothic-brm-hinata.webp" },
         { key: "airi",   sid: 0, label: "西条 藍里",   sub: "全6種", price: 1500, img: "gothic-brm-airi.webp" },
-        { key: "rana",   sid: 0, label: "月城 蘭花",   sub: "全6種", price: 1500, img: "gothic-brm-rana.webp" },
         { key: "all",    sid: 0, label: "全員集合",    sub: "全5種", price: 5000, img: "gothic-brm-all.webp" },
       ],
       desc: "黒ゴシック衣装をまとったSugarNoteが、限定ブロマイドになって登場しました。\n可愛らしさの中に少しミステリアスな雰囲気を添えた、特別な姿をお届けします。\nどの一枚に出会えるか、届くまで楽しみにお待ちください。",
@@ -330,7 +325,6 @@ const GOODS = {
         { key: "fuka",   sid: 0, label: "坂東 楓夏",   price: 4000, img: "retro-deco-fuka.webp" },
         { key: "hinata", sid: 0, label: "坂東 日奈多", price: 4000, img: "retro-deco-hinata.webp" },
         { key: "airi",   sid: 0, label: "西条 藍里",   price: 4000, img: "retro-deco-airi.webp" },
-        { key: "rana",   sid: 0, label: "月城 蘭花",   price: 4000, img: "retro-deco-rana.webp" },
       ],
       desc: "レトロワンピース衣装で撮影した特別なデコチェキです。\nメンバーが一枚一枚、心を込めてデコレーションしてお届けします。\nどこか懐かしく可愛らしい雰囲気を閉じ込めた、世界にたった一枚のチェキです。\nお気に入りのメンバーの特別な一枚をぜひお迎えしてください。",
       contents: ["デコチェキ 1枚"],

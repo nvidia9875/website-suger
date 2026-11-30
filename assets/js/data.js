@@ -142,23 +142,6 @@ const SN = {
       },
       sns: { x: "https://x.com/sugarnote_airi?s=20", instagram: "https://www.instagram.com/sugarnote_airi/", tiktok: "https://www.tiktok.com/@sugarnote_airi" },
     },
-    {
-      id: "rana", name: "月城蘭花", short: "蘭花", kana: "ツキシロラナ", romaji: "TSUKISHIRO RANA", thai: "สึกิชิโระ ราน่า",
-      birth: "2007-11-06", origin: { ja: "東京都", en: "Tokyo", th: "โตเกียว" },
-      mbti: "ISFP", mbtiLabel: { ja: "冒険家", en: "The Adventurer", th: "นักผจญภัย" },
-      color: "Purple", img: "member-rana.jpg", face: "face-rana.jpg",
-      skills: {
-        ja: ["韓国語（韓国人のため日本語・韓国語の2カ国語話せます）", "絵を描くこと"],
-        en: ["Korean (being Korean, speaks both Japanese and Korean)", "Drawing"],
-        th: ["ภาษาเกาหลี (เป็นคนเกาหลี จึงพูดได้ทั้งภาษาญี่ปุ่นและเกาหลี)", "วาดรูป"],
-      },
-      memo: {
-        ja: ["ダンス（歴3年）", "趣味：ゲーム"],
-        en: ["Dance (3 yrs)", "Hobby: gaming"],
-        th: ["เต้น (3 ปี)", "งานอดิเรก: เล่นเกม"],
-      },
-      sns: { x: "https://x.com/sugarnote_rana", instagram: "https://www.instagram.com/sugarnote_rana/", tiktok: "https://www.tiktok.com/@sugarnote_rana" },
-    },
   ],
 
   /* お知らせ。url は現行サイトの記事ページ（移行後は自サイトの記事URLへ置換する） */
@@ -207,13 +190,11 @@ SN.imgSize = {
   "member-ririho.jpg": [1354, 1896],
   "member-nanako.jpg": [1339, 1875],
   "member-fuka.jpg": [1031, 1444],
-  "member-rana.jpg": [1066, 1600],
   "face-hinata.jpg": [480, 480],
   "face-airi.jpg": [480, 480],
   "face-ririho.jpg": [480, 480],
   "face-nanako.jpg": [480, 480],
   "face-fuka.jpg": [480, 480],
-  "face-rana.jpg": [480, 480],
   "cd-01.jpg": [612, 615],
   "cd-02.jpg": [1200, 1200],
   "cd-03.jpg": [1200, 1200],
