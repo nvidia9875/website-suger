@@ -140,8 +140,9 @@ cp out/*.webp assets/img/goods/
 
 ### お問い合わせフォーム
 
-**2026-10 時点はフォームを外している**（受信先のメールアドレスが未定のため。メニューの CONTACT とトップの CONTACT 欄も削除）。規約・プライバシー・特商法の問い合わせ先は info@sugarnote.jp。
-戻すときは、`git log -S 'id="contact-form"' -- index.html` でフォームを外す前のコミットを探して CONTACT 欄とメニューの CONTACT を戻し、`data.js` の `SN.contactForm` を設定する（未設定のままだと CONTACT 欄は表示されない）。Web3Forms を使う場合:
+**2026-12-02 にフォームを戻した**（伊藤さん依頼。ページ下の「運営会社」から LINDO に問い合わせが行っていたため、「運営会社」のリンクは外して「お問い合わせ」に置き換えた）。送信先は Web3Forms（無料プラン）で、アカウントは contact@sugarnote.jp。届いたメールは contact@ → 伊藤さんの Gmail に転送される。電話番号は出さない（`SN.brand.contact.tel` を空にしている）。
+問い合わせの種類は `SN.contactTypes`（2026-12-02 伊藤さん確認済みの5つ）。外すときは `SN.contactForm.endpoint` を空にすれば CONTACT 欄は隠れる（メニュー・ページ下のリンクは別途外す）。
+設定の形:
 
 ```js
 contactForm: { endpoint: "https://api.web3forms.com/submit", fields: { access_key: "（Web3Forms のキー）" } },

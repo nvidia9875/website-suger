@@ -31,7 +31,7 @@ const SN_I18N = {
       orderHint: "グッズのご注文・配送に関するお問い合わせは、ご注文番号を添えていただくとスムーズです。",
       mail: "メール", tel: "お電話",
     },
-    foot: { terms: "利用規約", privacy: "プライバシーポリシー", legal: "特定商取引法に基づく表記", company: "運営会社", backHome: "トップへ戻る", copyright: "© 2026 SugarNote Official. All Rights Reserved." },
+    foot: { contact: "お問い合わせ", terms: "利用規約", privacy: "プライバシーポリシー", legal: "特定商取引法に基づく表記", company: "運営会社", backHome: "トップへ戻る", copyright: "© 2026 SugarNote Official. All Rights Reserved." },
     oshi: {
       label: "推し", choose: "推しをえらぶ",
       hint: "複数選べます。選んだ子のグッズはグッズページの上にまとまり、最後に選んだ子の色がサイトの下線やリボンになります。この端末にだけ保存されます。",
@@ -99,7 +99,7 @@ const SN_I18N = {
       orderHint: "For merchandise orders and shipping, please include your order number.",
       mail: "Email", tel: "Phone",
     },
-    foot: { terms: "Terms of Use", privacy: "Privacy Policy", legal: "Legal Notice", company: "About Us", backHome: "Back to top", copyright: "© 2026 SugarNote Official. All Rights Reserved." },
+    foot: { contact: "Contact", terms: "Terms of Use", privacy: "Privacy Policy", legal: "Legal Notice", company: "About Us", backHome: "Back to top", copyright: "© 2026 SugarNote Official. All Rights Reserved." },
     oshi: {
       label: "Oshi", choose: "Choose your oshi",
       hint: "Pick as many as you like. Their goods gather at the top of the GOODS page, and the last one you pick colors the site's underlines and ribbon. Saved on this device only.",
@@ -167,7 +167,7 @@ const SN_I18N = {
       orderHint: "หากสอบถามเรื่องการสั่งซื้อหรือการจัดส่งสินค้า กรุณาระบุหมายเลขคำสั่งซื้อ",
       mail: "อีเมล", tel: "โทรศัพท์",
     },
-    foot: { terms: "ข้อกำหนดการใช้งาน", privacy: "นโยบายความเป็นส่วนตัว", legal: "ข้อมูลตามกฎหมายการค้า", company: "เกี่ยวกับเรา", backHome: "กลับหน้าแรก", copyright: "© 2026 SugarNote Official. All Rights Reserved." },
+    foot: { contact: "ติดต่อ", terms: "ข้อกำหนดการใช้งาน", privacy: "นโยบายความเป็นส่วนตัว", legal: "ข้อมูลตามกฎหมายการค้า", company: "เกี่ยวกับเรา", backHome: "กลับหน้าแรก", copyright: "© 2026 SugarNote Official. All Rights Reserved." },
     oshi: {
       label: "โอชิ", choose: "เลือกโอชิของคุณ",
       hint: "เลือกได้หลายคน สินค้าของโอชิจะรวมอยู่ด้านบนของหน้าสินค้า และสีของคนที่เลือกล่าสุดจะเป็นสีเส้นใต้และริบบิ้นของเว็บไซต์ บันทึกไว้ในอุปกรณ์นี้เท่านั้น",

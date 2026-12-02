@@ -23,7 +23,8 @@ const SN = {
     companyUrl: "https://styledbylindo.com/",
     contact: {
       email: "contact@sugarnote.jp",
-      tel: "03-5308-5822",
+      /* 電話番号。空ならお問い合わせ欄に出さない（2026-12 時点は出さない。特商法ページの電話番号は legal.html に直書き） */
+      tel: "",
       hours: { ja: "受付時間 10:00-18:00（土日祝を除く）", en: "10:00–18:00 JST, weekdays", th: "10:00–18:00 (เวลาญี่ปุ่น) วันจันทร์–ศุกร์" },
     },
     sns: {
@@ -166,10 +167,15 @@ const SN = {
     publicUrl: "https://timetreeapp.com/public_calendars/sugarnote_schedule",
   },
 
-  /* お問い合わせフォームの送信先。2026-10 時点はフォームを外している（受信先のメールアドレスが未定）。
-     フォームを戻すときは endpoint を設定する。未設定のままだと CONTACT 欄は表示されない。
+  /* お問い合わせフォームの送信先。2026-12-02 に Web3Forms で戻した（伊藤さん依頼。運営会社＝LINDO に問い合わせが行っていたため）。
+     endpoint を空にすると CONTACT 欄は表示されない。
      Web3Forms を使う場合: endpoint = "https://api.web3forms.com/submit", fields = { access_key: "…" } */
-  contactForm: { endpoint: "", fields: {} },
+  contactForm: {
+    endpoint: "https://api.web3forms.com/submit",
+    /* Web3Forms（無料プラン）。アカウントは contact@sugarnote.jp、フォーム名「SugarNote 公式サイト お問い合わせ」（2026-12-02 作成）。
+       届く先はアカウントのメールアドレス（contact@ → 伊藤さんの Gmail に転送）。access_key は公開してよい鍵 */
+    fields: { access_key: "997bc194-e684-4ada-836d-4a06b7737379", from_name: "SugarNote 公式サイト" },
+  },
 
   contactTypes: {
     ja: ["出演依頼", "取材・メディア関連", "ファンレター・プレゼントについて", "グッズのご注文について", "その他"],

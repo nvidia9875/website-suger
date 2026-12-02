@@ -92,7 +92,8 @@
     var c = SN.brand.contact;
     el.innerHTML =
       '<p><span class="k">' + esc(SNLang.t("form.mail")) + '</span><a href="' + url("mailto:" + c.email) + '">' + esc(c.email) + "</a></p>" +
-      '<p><span class="k">' + esc(SNLang.t("form.tel")) + '</span><a href="' + url("tel:" + c.tel.replace(/[^\d+]/g, "")) + '">' + esc(c.tel) + "</a><small>" + esc(SN.pick(c.hours, SNLang.current)) + "</small></p>" +
+      /* 電話番号は SN.brand.contact.tel が空なら出さない（2026-12 時点は出さない。運営会社の番号に問い合わせが行くため） */
+      (c.tel ? '<p><span class="k">' + esc(SNLang.t("form.tel")) + '</span><a href="' + url("tel:" + c.tel.replace(/[^\d+]/g, "")) + '">' + esc(c.tel) + "</a><small>" + esc(SN.pick(c.hours, SNLang.current)) + "</small></p>" : "") +
       "<p><small>" + esc(SNLang.t("form.orderHint")) + "</small></p>";
   }
 

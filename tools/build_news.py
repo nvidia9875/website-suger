@@ -62,6 +62,7 @@ TPL = """<!DOCTYPE html>
     <a href="{up}index.html#news" data-i18n="nav.information">INFORMATION</a>
     <a href="{up}index.html#schedule" data-i18n="nav.schedule">SCHEDULE</a>
     <a href="{up}goods.html" data-goods-link data-i18n="nav.goods">GOODS</a>
+    <a href="{up}index.html#contact" data-i18n="nav.contact">CONTACT</a>
   </nav>
   <div class="head-tools">
     <div class="lang" role="group" aria-label="Language">
@@ -95,15 +96,15 @@ TPL = """<!DOCTYPE html>
       <a href="{up}terms.html" data-i18n="foot.terms">利用規約</a>
       <a href="{up}privacy.html" data-i18n="foot.privacy">プライバシーポリシー</a>
       <a href="{up}legal.html" data-legal-link data-i18n="foot.legal">特定商取引法に基づく表記</a>
-      <a href="https://styledbylindo.com/" target="_blank" rel="noopener" data-i18n="foot.company">運営会社</a>
+      <a href="{up}index.html#contact" data-i18n="foot.contact">お問い合わせ</a>
     </nav>
     <p class="foot-copy" data-i18n="foot.copyright">© 2026 SugarNote Official. All Rights Reserved.</p>
   </div>
 </footer>
 
-<script src="{up}assets/js/data.js?v=10" defer></script>
+<script src="{up}assets/js/data.js?v=11" defer></script>
 <script src="{up}assets/js/goods-data.js?v=15" defer></script>
-<script src="{up}assets/js/i18n.js?v=15" defer></script>
+<script src="{up}assets/js/i18n.js?v=16" defer></script>
 <script src="{up}assets/js/site.js?v=5" defer></script>
 <script src="{up}assets/js/oshi.js?v=3" defer></script>
 <script src="{up}assets/js/page.js?v=1" defer></script>
